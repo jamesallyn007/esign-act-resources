@@ -118,3 +118,7 @@ Found an error or want to add a resource? Open an issue or pull request.
 © eSign Services. Released under the MIT License — see [LICENSE](./LICENSE).
 
 🌐 **[esignservices.app](https://esignservices.app)** · ✉️ support@esignservices.app
+
+### 📚 Further Reading & Legal Context
+*   **[ESIGN Act vs. UETA: What Is the Difference in Document Legality?](https://esignservices.app/blog/esign-act-vs-ueta-difference)** — A structural breakdown of the federal and state-level legal frameworks governing electronic transactions, compliance protocols, and audit trail requirements.
+*   **[How to Sign a PDF Without DocuSign](https://esignservices.app/blog/how-to-sign-pdf-without-docusign)** — An operational guide to executing legally binding contracts using zero-subscription, pay-per-document infrastructure.
